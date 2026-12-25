@@ -1,0 +1,30 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Editor settings
+.vscode/
+# Older synthetic dataset versions
+Data/Synthetic/synthetic_payment_transactions.csv
+Data/Synthetic/synthetic_payment_transactions_v1_backup.csv
+Data/Synthetic/synthetic_payment_transactions_v2.csv
+Data/Synthetic/synthetic_payment_transactions_v3.csv
+python_archive/

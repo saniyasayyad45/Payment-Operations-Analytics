@@ -1,0 +1,9 @@
+metric,value
+Total transactions,100000.0
+Initially failed transactions,6002.0
+Transactions receiving retries,4510.0
+Total retry attempts,8470.0
+Recovered transactions,3702.0
+Transactions still failed,2300.0
+Overall retry rate (%),4.51
+Overall recovery rate (%),61.68

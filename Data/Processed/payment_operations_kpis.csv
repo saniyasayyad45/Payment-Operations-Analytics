@@ -1,0 +1,11 @@
+KPI,Value
+Total Transactions,100000.0
+Successful Transactions,91965.0
+Failed Transactions,6048.0
+Pending Transactions,1987.0
+Success Rate (%),91.96
+Failure Rate (%),6.05
+Pending Rate (%),1.99
+Total Transaction Value (INR),40321145.17
+Average Transaction Value (INR),403.21
+Average Processing Time (ms),795.3

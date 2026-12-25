@@ -1,0 +1,4 @@
+refund_status,refund_count,total_refund_amount,average_refund_amount,average_elapsed_hours,percentage_of_refunds
+Completed,2403,772383.84,321.42,59.79,50.23
+Initiated,1433,442154.92,308.55,59.23,29.95
+Pending,948,314836.7,332.11,60.55,19.82

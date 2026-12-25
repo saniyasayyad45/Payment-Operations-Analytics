@@ -1,0 +1,5 @@
+refund_reason,refund_count,total_refund_amount,average_refund_amount,average_elapsed_hours,percentage_of_refunds
+Customer Request,2114,696944.71,329.68,59.57,44.19
+Duplicate Transaction,734,197843.87,269.54,59.75,15.34
+Merchant Cancellation,1263,403490.33,319.47,60.81,26.4
+Service Issue,673,231096.54,343.38,58.5,14.07

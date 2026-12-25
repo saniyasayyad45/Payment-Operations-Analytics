@@ -1,0 +1,7 @@
+KPI,Value
+Initially Failed Transactions,6000.0
+Recovered Transactions,3797.0
+Transactions Still Failed,2203.0
+Transactions That Received Retries,4552.0
+Overall Recovery Rate (%),63.28
+Recovery Among Retried Transactions (%),83.41

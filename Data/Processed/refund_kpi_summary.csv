@@ -1,0 +1,14 @@
+metric,value
+Total transactions,100000.0
+Total refund records,4784.0
+Refund rate (%),4.78
+Completed refunds,2403.0
+Initiated refunds,1433.0
+Pending refunds,948.0
+Refund completion rate (%),50.23
+Total refund amount (INR),1529375.46
+Completed refund amount (INR),772383.84
+Average refund amount (INR),319.69
+Average completed refund amount (INR),321.42
+Average refund elapsed time (hours),59.77
+Average completed refund elapsed time (hours),59.79

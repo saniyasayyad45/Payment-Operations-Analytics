@@ -1,0 +1,5 @@
+retry_attempts,total_transactions,recovered_transactions,still_failed_transactions,recovery_rate_pct
+0,1448,0,1448,0.0
+1,2044,2044,0,100.0
+2,1129,1129,0,100.0
+3,1379,624,755,45.25018129079042

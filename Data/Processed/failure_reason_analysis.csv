@@ -1,0 +1,6 @@
+failure_reason,failure_count,failure_percentage
+Insufficient Balance,1563,25.843253968253972
+Bank Server Timeout,1515,25.049603174603174
+Technical Error,1186,19.60978835978836
+Network Issue,925,15.29431216931217
+Incorrect UPI PIN,859,14.20304232804233
