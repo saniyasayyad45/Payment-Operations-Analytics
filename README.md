@@ -222,7 +222,33 @@ The correlation is exploratory and does not establish causation. RBI fraud stati
 
 ## 8. Power BI Dashboard
 
-The Power BI report contains five analytical pages:
+The Power BI report contains five analytical pages. The screenshots below provide a static preview, while the PBIX file is available for interactive exploration in Power BI Desktop.
+
+### Dashboard Preview
+
+**1. Executive Overview**
+
+![Executive Overview](powerbi/screenshots/01_executive_overview.png)
+
+**2. Payment Operations**
+
+![Payment Operations](powerbi/screenshots/02_payment_operations.png)
+
+**3. Failure & Recovery**
+
+![Failure & Recovery](powerbi/screenshots/03_failure_recovery.png)
+
+**4. Refund Analytics**
+
+![Refund Analytics](powerbi/screenshots/04_refund_analytics.png)
+
+**5. India Payments Context**
+
+![India Payments Context](powerbi/screenshots/05_india_payments_context.png)
+
+[Download the Power BI report (.pbix)](powerbi/Payment_Operations_Analytics.pbix)
+
+### Report Pages
 
 **1. Executive Overview**
 
