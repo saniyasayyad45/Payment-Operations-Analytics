@@ -1,4 +1,4 @@
-# Digital Payment Operations Analytics | India
+# End-to-End Digital Payment Operations Analytics | India
 
 An end-to-end data analytics project analysing digital payment operations, transaction failures, retry recovery, refunds, and India's digital payment ecosystem using Python, PostgreSQL, and Power BI.
 
